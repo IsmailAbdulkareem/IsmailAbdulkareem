@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="t d">
+  <title id="t">Ismail Abdul Kareem</title>
+  <desc id="d">AI Developer working on RAG, LangChain and n8n automation. Intern at Saylani Mass IT Training.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0B1020"/>
+      <stop offset="0.6" stop-color="#121035"/>
+      <stop offset="1" stop-color="#1E1150"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="930" cy="160" r="380" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#7C3AED" stop-opacity="0.30"/>
+      <stop offset="1" stop-color="#7C3AED" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent" x1="64" y1="0" x2="580" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#22D3EE"/>
+      <stop offset="1" stop-color="#A78BFA"/>
+    </linearGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#FFFFFF" fill-opacity="0.07"/>
+    </pattern>
+    <clipPath id="card"><rect width="1200" height="320" rx="20"/></clipPath>
+  </defs>
+  <style>
+    .mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace}
+    .sans{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
+    .flow{stroke-dasharray:4 8;animation:flow 1s linear infinite}
+    .pulse{animation:pulse 1.6s ease-in-out infinite}
+    .caret{animation:blink 1.1s steps(1) infinite}
+    @keyframes flow{to{stroke-dashoffset:-24}}
+    @keyframes pulse{0%,100%{opacity:1}50%{opacity:.3}}
+    @keyframes blink{50%{fill-opacity:0}}
+    @media (prefers-reduced-motion:reduce){.flow,.pulse,.caret{animation:none}}
+  </style>
+  <g clip-path="url(#card)">
+    <rect width="1200" height="320" fill="url(#bg)"/>
+    <rect width="1200" height="320" fill="url(#dots)"/>
+    <rect width="1200" height="320" fill="url(#glow)"/>
+  </g>
+  <rect x="0.5" y="0.5" width="1199" height="319" rx="19.5" fill="none" stroke="#FFFFFF" stroke-opacity="0.08"/>
+  <text x="64" y="88" class="mono" font-size="17" fill="#64748B">~/karachi <tspan fill="#22D3EE">$</tspan> whoami<tspan class="caret" fill="#22D3EE">_</tspan></text>
+  <text x="64" y="150" class="sans" font-size="54" font-weight="800" fill="#F8FAFC" letter-spacing="-1.5">Ismail Abdul Kareem</text>
+  <text x="64" y="192" class="mono" font-size="20" fill="url(#accent)">AI Developer · RAG &amp; Automation · Agentic AI</text>
+  <g transform="translate(64 222)">
+    <rect width="352" height="38" rx="19" fill="#FFFFFF" fill-opacity="0.05" stroke="#FFFFFF" stroke-opacity="0.12"/>
+    <circle cx="21" cy="19" r="5" fill="#34D399" class="pulse"/>
+    <text x="36" y="24" class="mono" font-size="15" fill="#CBD5E1">Intern @ Saylani Mass IT Training</text>
+  </g>
+  <g transform="translate(712 48)">
+    <rect width="440" height="224" rx="14" fill="#0B1020" fill-opacity="0.7" stroke="#FFFFFF" stroke-opacity="0.10"/>
+    <line x1="0" y1="40" x2="440" y2="40" stroke="#FFFFFF" stroke-opacity="0.08"/>
+    <circle cx="22" cy="20" r="5.5" fill="#FF5F57"/>
+    <circle cx="40" cy="20" r="5.5" fill="#FEBC2E"/>
+    <circle cx="58" cy="20" r="5.5" fill="#28C840"/>
+    <text x="220" y="25" text-anchor="middle" class="mono" font-size="14" fill="#94A3B8">rag_pipeline.py</text>
+    <path d="M110 81 H330 V159 H110" fill="none" stroke="#67E8F9" stroke-opacity="0.7" stroke-width="2" class="flow"/>
+    <circle r="4" fill="#22D3EE">
+      <animateMotion dur="3.2s" repeatCount="indefinite" path="M110 81 H330 V159 H110"/>
+    </circle>
+    <g class="mono" font-size="16">
+      <rect x="32" y="58" width="156" height="46" rx="10" fill="#141A33" stroke="#22D3EE" stroke-opacity="0.5"/>
+      <text x="50" y="87" fill="#475569">01</text><text x="80" y="87" fill="#E2E8F0">ingest</text>
+      <rect x="252" y="58" width="156" height="46" rx="10" fill="#141A33" stroke="#22D3EE" stroke-opacity="0.5"/>
+      <text x="270" y="87" fill="#475569">02</text><text x="300" y="87" fill="#E2E8F0">embed</text>
+      <rect x="252" y="136" width="156" height="46" rx="10" fill="#141A33" stroke="#A78BFA" stroke-opacity="0.6"/>
+      <text x="270" y="165" fill="#475569">03</text><text x="300" y="165" fill="#E2E8F0">retrieve</text>
+      <rect x="32" y="136" width="156" height="46" rx="10" fill="#141A33" stroke="#A78BFA" stroke-opacity="0.6"/>
+      <text x="50" y="165" fill="#475569">04</text><text x="80" y="165" fill="#E2E8F0">generate</text>
+    </g>
+    <text x="220" y="208" text-anchor="middle" class="mono" font-size="14" fill="#34D399">✓ answers grounded in your own data</text>
+  </g>
+</svg>
