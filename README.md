@@ -148,8 +148,7 @@ const ismail = {
   <br/>
   <img src="https://streak-stats.demolab.com/?user=IsmailAbdulkareem&theme=tokyonight&hide_border=true&border_radius=12" alt="GitHub streak"/>
   <br/><br/>
-  <img src="./assets/metrics-achievements.svg" width="49%" alt="GitHub achievements"/>
-  <img src="./assets/metrics-isocalendar.svg" width="49%" alt="Isometric contribution calendar"/>
+  <img src="./assets/metrics-isocalendar.svg" width="80%" alt="Isometric contribution calendar"/>
 </div>
 
 ## 🤝 Connect

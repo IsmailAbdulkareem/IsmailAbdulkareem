@@ -15,17 +15,6 @@ jobs:
     permissions:
       contents: write
     steps:
-      - name: Achievements (replaces trophies)
-        uses: lowlighter/metrics@latest
-        with:
-          filename: assets/metrics-achievements.svg
-          token: ${{ secrets.METRICS_TOKEN }}
-          base: ""
-          config_timezone: Asia/Karachi
-          plugin_achievements: yes
-          plugin_achievements_display: compact
-          plugin_achievements_limit: 8
-
       - name: Isometric calendar (replaces activity graph)
         uses: lowlighter/metrics@latest
         with:
